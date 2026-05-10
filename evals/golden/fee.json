@@ -1,0 +1,183 @@
+{
+  "category": "fee",
+  "count": 10,
+  "items": [
+    {
+      "id": "fee_77d87671",
+      "category": "fee",
+      "source_file": "05073_1001521.pdf",
+      "file_path": "/Users/adityajuvali/Documents/AJ/learn/ONG_RAG/data/fee/05073_1001521.pdf",
+      "question": "What is the recording number for the Oil and Gas Lease covering All of Section 26, Township 14 South, Range 54 West in Lincoln County, Colorado?",
+      "expected_answer": "Rec. # 331558",
+      "supporting_pages": [
+        1
+      ],
+      "supporting_substrings": [
+        "All of Section 26, Township 14 South, Range 54 West",
+        "Rec. # 331558"
+      ],
+      "difficulty": "medium",
+      "notes": ""
+    },
+    {
+      "id": "fee_359410ab",
+      "category": "fee",
+      "source_file": "05073_1001521.pdf",
+      "file_path": "/Users/adityajuvali/Documents/AJ/learn/ONG_RAG/data/fee/05073_1001521.pdf",
+      "question": "How many Oil and Gas Leases are released in this document, and who is the Lessor on all of them?",
+      "expected_answer": "Three leases are released, and the Lessor on all of them is Betty A. Clark.",
+      "supporting_pages": [
+        1
+      ],
+      "supporting_substrings": [
+        "Betty A. Clark",
+        "Rec. # 331557",
+        "Rec. # 331558",
+        "Rec. # 331559"
+      ],
+      "difficulty": "hard",
+      "notes": ""
+    },
+    {
+      "id": "fee_63a4494d",
+      "category": "fee",
+      "source_file": "05123_45945.pdf",
+      "file_path": "/Users/adityajuvali/Documents/AJ/learn/ONG_RAG/data/fee/05123_45945.pdf",
+      "question": "What is the royalty percentage for oil produced and saved from the leased premises under this lease?",
+      "expected_answer": "15.00%",
+      "supporting_pages": [
+        1
+      ],
+      "supporting_substrings": [
+        "deliver to the credit of Lessor, free of cost, in the pipe line to which Lessee may connect wells on said land, the equal of 15.00% part of all oil produced and saved from the leased premises"
+      ],
+      "difficulty": "easy",
+      "notes": ""
+    },
+    {
+      "id": "fee_7af2bd4d",
+      "category": "fee",
+      "source_file": "05123_45945.pdf",
+      "file_path": "/Users/adityajuvali/Documents/AJ/learn/ONG_RAG/data/fee/05123_45945.pdf",
+      "question": "How many acres are covered by the lease, and what is the primary term of the lease?",
+      "expected_answer": "2.50 acres, more or less, with a primary term of Five (5) years from October 28, 2011.",
+      "supporting_pages": [
+        1
+      ],
+      "supporting_substrings": [
+        "2.50 acres, more or less",
+        "this lease shall remain in force for a term of Five (5) years from this date"
+      ],
+      "difficulty": "medium",
+      "notes": ""
+    },
+    {
+      "id": "fee_ab59d7bb",
+      "category": "fee",
+      "source_file": "05123_54615.pdf",
+      "file_path": "/Users/adityajuvali/Documents/AJ/learn/ONG_RAG/data/fee/05123_54615.pdf",
+      "question": "Who is the Buyer in the Purchase and Sale Agreement dated March 8, 2010, as described in the Memorandum of Agreement filed in Weld County, Colorado?",
+      "expected_answer": "TARH E&P Holdings, LP, c/o Texas American Resources Company, 401 Congress Ave., Ste. 1600, Austin, Texas, 78701",
+      "supporting_pages": [
+        1
+      ],
+      "supporting_substrings": [
+        "TARH E&P Holdings, LP, c/o Texas American Resources Company, 401 Congress Ave., Ste. 1600, Austin, Texas, 78701",
+        "as Buyer, (the \"Agreement\") regarding those certain Oil and Gas Leases"
+      ],
+      "difficulty": "easy",
+      "notes": ""
+    },
+    {
+      "id": "fee_b886cb61",
+      "category": "fee",
+      "source_file": "05123_54615.pdf",
+      "file_path": "/Users/adityajuvali/Documents/AJ/learn/ONG_RAG/data/fee/05123_54615.pdf",
+      "question": "Which lessor executed an oil and gas lease with DeClar Oil and Gas, Inc. covering Township 9 North, Range 62 West, Section 4: Lot 4, SW/4NW/4 and W/2SW/4, and on what date was that lease recorded?",
+      "expected_answer": "Lois F. Freemeyer, fka Lois F. Gracik, recorded on 10/18/09",
+      "supporting_pages": [
+        3
+      ],
+      "supporting_substrings": [
+        "Lois F. Freemeyer, fka Lois F. Gracik",
+        "Township 9 North, Range 62 West",
+        "Section 4: Lot 4, SW/4NW/4 and W/2SW/4 (aka W/2W/2)"
+      ],
+      "difficulty": "medium",
+      "notes": ""
+    },
+    {
+      "id": "fee_e83c9c60",
+      "category": "fee",
+      "source_file": "35073_14982369.pdf",
+      "file_path": "/Users/adityajuvali/Documents/AJ/learn/ONG_RAG/data/fee/35073_14982369.pdf",
+      "question": "What is the recording fee listed on the Release of Oil and Gas Leases filed in Kingfisher County on May 3, 2019?",
+      "expected_answer": "$17.00",
+      "supporting_pages": [
+        1
+      ],
+      "supporting_substrings": [
+        "Fee: $17.00",
+        "Jeannie Boevers - Kingfisher County Clerk",
+        "05/03/2019 08:23 AM"
+      ],
+      "difficulty": "easy",
+      "notes": ""
+    },
+    {
+      "id": "fee_8d8b1fa8",
+      "category": "fee",
+      "source_file": "35073_14982369.pdf",
+      "file_path": "/Users/adityajuvali/Documents/AJ/learn/ONG_RAG/data/fee/35073_14982369.pdf",
+      "question": "Which lessor executed both a NW/4 and a SW/4 lease in Section 21, T15N-R5W, Kingfisher County with Oklahoma Energy Acquisitions LP on 08/15/18, and what are the corresponding lease numbers for those two leases?",
+      "expected_answer": "Janelle Theresa Grellner A/K/A Janelle Theresa Jacobs executed both leases; the NW/4 lease number is I-2018-012019 and the SW/4 lease number is I-2018-012020.",
+      "supporting_pages": [
+        2,
+        3
+      ],
+      "supporting_substrings": [
+        "JANELLE THERESA GRELLNER A/K/A JANELLE THERESA JACOBS",
+        "SEC 21: NW/4 08/15/18 3190 183 1-2018-012019",
+        "SEC 21: SW/4 08/15/18 1-2018-012020"
+      ],
+      "difficulty": "hard",
+      "notes": ""
+    },
+    {
+      "id": "fee_d20b7064",
+      "category": "fee",
+      "source_file": "35137_2309369.pdf",
+      "file_path": "/Users/adityajuvali/Documents/AJ/learn/ONG_RAG/data/fee/35137_2309369.pdf",
+      "question": "What is the overriding royalty interest percentage reserved by the Assignor in this Term Assignment of Oil and Gas Leases?",
+      "expected_answer": "The overriding royalty interest equals the positive difference between seventy-five percent (75.0%) and existing leasehold burdens appearing of record, including Lessor's royalty, as of December 5, 2013.",
+      "supporting_pages": [
+        1
+      ],
+      "supporting_substrings": [
+        "Assignor hereby reserves an overriding royalty interest equal to the positive difference between seventy-five percent (75.0%) and existing leasehold burdens appearing of record",
+        "including Lessor's royalty, as of December 5, 2013"
+      ],
+      "difficulty": "medium",
+      "notes": ""
+    },
+    {
+      "id": "fee_b76b3f03",
+      "category": "fee",
+      "source_file": "35137_2309369.pdf",
+      "file_path": "/Users/adityajuvali/Documents/AJ/learn/ONG_RAG/data/fee/35137_2309369.pdf",
+      "question": "Which lease in Exhibit 'A' was dated the latest among all leases listed, and who was the lessor for that lease?",
+      "expected_answer": "Lease 12 (Margaret H. Singletary) and Lease 13 (Dick Wegener), both dated January 20, 1970, along with Lease 14 (Phil Taber), Lease 15 (C. B. McMahan), and Lease 18 (Harry Johnson) dated February 9, 1970 are the latest. The latest date is February 9, 1970, with lessors Phil Taber, C. B. McMahan, and Harry Johnson.",
+      "supporting_pages": [
+        5,
+        6
+      ],
+      "supporting_substrings": [
+        "Phil Taber\nLessor:\nWinston Coffman\nLessee:\nDated:\nFebruary 9, 1970\nRecorded:\nBook 1045, Page 81",
+        "C. B. McMahan\nLessee:\nWinston Coffman\nDated:\nFebruary 9, 1970\nRecorded:\nBook 1047, Page 214",
+        "Harry Johnson\nLessee:\nWinston Coffman\nDated:\nFebruary 9, 1970\nRecorded\nBook 1045, Page 347"
+      ],
+      "difficulty": "hard",
+      "notes": ""
+    }
+  ]
+}

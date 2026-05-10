@@ -1,0 +1,176 @@
+{
+  "category": "energy",
+  "count": 10,
+  "items": [
+    {
+      "id": "energy_23266bac",
+      "category": "energy",
+      "source_file": "AB0001187_100122805721W400_REC-CERT_x_20210409.pdf",
+      "file_path": "/Users/adityajuvali/Documents/AJ/learn/ONG_RAG/data/energy/AB0001187_100122805721W400_REC-CERT_x_20210409.pdf",
+      "question": "What is the reclamation certificate number issued to Imperial Oil Resources Limited for the ESSO REDWATER EX 12-28-57-21 well?",
+      "expected_answer": "31074302",
+      "supporting_pages": [
+        1
+      ],
+      "supporting_substrings": [
+        "RECLAMATION CERTIFICATE NO. 31074302",
+        "Imperial Oil Resources Limited, in connection with or incidental to the activities"
+      ],
+      "difficulty": "easy",
+      "notes": ""
+    },
+    {
+      "id": "energy_9b863a90",
+      "category": "energy",
+      "source_file": "AB0001187_100122805721W400_REC-CERT_x_20210409.pdf",
+      "file_path": "/Users/adityajuvali/Documents/AJ/learn/ONG_RAG/data/energy/AB0001187_100122805721W400_REC-CERT_x_20210409.pdf",
+      "question": "What is the total area (in hectares) of the well site and work area combined, as shown on the site plan for the 12-28-57-21-W4M location?",
+      "expected_answer": "1.303 ha (3.22 ac.)",
+      "supporting_pages": [
+        2
+      ],
+      "supporting_substrings": [
+        "WELL SITE = 1.210 ha (2.99 ac.)",
+        "WORK AREA = 0.093 ha (0.23 ac.)",
+        "TOTAL = 1.303 ha (3.22 ac.)"
+      ],
+      "difficulty": "medium",
+      "notes": ""
+    },
+    {
+      "id": "energy_f50f740e",
+      "category": "energy",
+      "source_file": "AB0148006_100060408417W400_REC-VARI_x_20200418.pdf",
+      "file_path": "/Users/adityajuvali/Documents/AJ/learn/ONG_RAG/data/energy/AB0148006_100060408417W400_REC-VARI_x_20200418.pdf",
+      "question": "What is the unique ID / License No associated with the Non-Generic Assessment Methodology document for Canadian Natural Resources Limited?",
+      "expected_answer": "00/06-04-084-17 W4/0 / #0148006",
+      "supporting_pages": [
+        1
+      ],
+      "supporting_substrings": [
+        "Unique ID / License No",
+        "00/06-04-084-17 W4/0 / #0148006"
+      ],
+      "difficulty": "easy",
+      "notes": ""
+    },
+    {
+      "id": "energy_b95990af",
+      "category": "energy",
+      "source_file": "AB0148006_100060408417W400_REC-VARI_x_20200418.pdf",
+      "file_path": "/Users/adityajuvali/Documents/AJ/learn/ONG_RAG/data/energy/AB0148006_100060408417W400_REC-VARI_x_20200418.pdf",
+      "question": "How many paired plots were conducted aerially during the non-generic site assessment of LOC910155, and which specific plots were they?",
+      "expected_answer": "4 paired plots were conducted aerially: A2/AC2, A3/AC3, A4/AC4, and A5/AC5.",
+      "supporting_pages": [
+        1
+      ],
+      "supporting_substrings": [
+        "the remaining 4 paired plots (A2/AC2-A5/AC5) were conducted aerially",
+        "The first paired plot (A1/AC1) was conducted on the ground for ground truthing"
+      ],
+      "difficulty": "medium",
+      "notes": ""
+    },
+    {
+      "id": "energy_45d03894",
+      "category": "energy",
+      "source_file": "CA_42-165-38702-0000_212623_Merope2HLogHeader.pdf",
+      "file_path": "/Users/adityajuvali/Documents/AJ/learn/ONG_RAG/data/energy/CA_42-165-38702-0000_212623_Merope2HLogHeader.pdf",
+      "question": "What is the API Serial Number for the Merope 2H well?",
+      "expected_answer": "42-168-38702",
+      "supporting_pages": [
+        1
+      ],
+      "supporting_substrings": [
+        "42-168-38702",
+        "API Serial No."
+      ],
+      "difficulty": "easy",
+      "notes": ""
+    },
+    {
+      "id": "energy_36d4a341",
+      "category": "energy",
+      "source_file": "CA_42-165-38702-0000_212623_Merope2HLogHeader.pdf",
+      "file_path": "/Users/adityajuvali/Documents/AJ/learn/ONG_RAG/data/energy/CA_42-165-38702-0000_212623_Merope2HLogHeader.pdf",
+      "question": "What is the bottom log interval depth and what logging date was recorded for the Merope 2H well operated by Ring Energy Inc?",
+      "expected_answer": "The bottom log interval is 9950.00 ft and the logging date is 03-Jan-2019.",
+      "supporting_pages": [
+        1
+      ],
+      "supporting_substrings": [
+        "Bottom Log Interval",
+        "9950.00 ft",
+        "03-Jan-2019"
+      ],
+      "difficulty": "medium",
+      "notes": ""
+    },
+    {
+      "id": "energy_556fcf7c",
+      "category": "energy",
+      "source_file": "IHS_DrillingCurve_4.pdf",
+      "file_path": "/Users/adityajuvali/Documents/AJ/learn/ONG_RAG/data/energy/IHS_DrillingCurve_4.pdf",
+      "question": "What is the total depth (TD) reached in this well according to the drilling curve?",
+      "expected_answer": "11,300 ft (11,300 feet)",
+      "supporting_pages": [
+        1
+      ],
+      "supporting_substrings": [
+        "11,$00ft( 24 hrS)↓AST TOURS MIS$ING AT #ND OF QRIGINAL HOLE",
+        "11,300",
+        "TD"
+      ],
+      "difficulty": "easy",
+      "notes": ""
+    },
+    {
+      "id": "energy_58d7bb12",
+      "category": "energy",
+      "source_file": "IHS_DrillingCurve_4.pdf",
+      "file_path": "/Users/adityajuvali/Documents/AJ/learn/ONG_RAG/data/energy/IHS_DrillingCurve_4.pdf",
+      "question": "What logging tools were run at 11,300 ft depth, and how many hours did that operation take?",
+      "expected_answer": "GYRO LOG, PLEX, HRLA, DIELECTRIC SCANNER, BHC SCANNER, NUCLEAR MAGNETIC RESONANCE & SGR LOG, and SWC were run; the operation took 30 hours.",
+      "supporting_pages": [
+        1
+      ],
+      "supporting_substrings": [
+        "11300ft ( 30hrS) RUN GYRO LOG, COND HOLE & RUN PLEX, HRLA, DIELECTRIC SCANNER, BHC SCANNER, NUCLEAR MAGNETIC RESONANCE & SGR LOG, RUN SWC"
+      ],
+      "difficulty": "medium",
+      "notes": ""
+    },
+    {
+      "id": "energy_f9f89c5f",
+      "category": "energy",
+      "source_file": "IHS_DrillingCurve_5.pdf",
+      "file_path": "/Users/adityajuvali/Documents/AJ/learn/ONG_RAG/data/energy/IHS_DrillingCurve_5.pdf",
+      "question": "At what depth was the rotary head changed at 16,472 feet, and how many hours did the operation take?",
+      "expected_answer": "The rotary head was changed at 16,472 ft and took 0 hours.",
+      "supporting_pages": [
+        1
+      ],
+      "supporting_substrings": [
+        "16,472ft( 0 hrs)CHANGE ROT HEAD"
+      ],
+      "difficulty": "easy",
+      "notes": ""
+    },
+    {
+      "id": "energy_cc272a0d",
+      "category": "energy",
+      "source_file": "IHS_DrillingCurve_5.pdf",
+      "file_path": "/Users/adityajuvali/Documents/AJ/learn/ONG_RAG/data/energy/IHS_DrillingCurve_5.pdf",
+      "question": "What operation was performed at 10,482 feet that took 3 hours, and what depth range was involved in the tight hole condition?",
+      "expected_answer": "At 10,482 ft (3 hrs), the operation was to work and ream a tight hole from 10,120 ft to 10,400 ft, and work stuck pipe at 10,400 ft.",
+      "supporting_pages": [
+        1
+      ],
+      "supporting_substrings": [
+        "10,482ft( 3 hrS)W & RM TIGHT HOLE F/10120 T/10400', WORK STUCK PIPE @ 10400'"
+      ],
+      "difficulty": "medium",
+      "notes": ""
+    }
+  ]
+}
