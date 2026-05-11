@@ -8,6 +8,10 @@ data/
 *.key
 *.pem
 secrets/
+users.json
+
+# DeepEval config / cache
+.deepeval/
 
 # Python
 __pycache__/

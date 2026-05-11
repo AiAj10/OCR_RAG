@@ -33,3 +33,8 @@ python-dotenv>=1.0.0
 
 # Evaluation harness (search-on-document IR + LLM-judge metrics)
 deepeval>=1.4.0
+
+# OpenSearch RAG module
+opensearch-py>=2.4.0          # OpenSearch Python client
+boto3>=1.34.0                  # AWS SDK (Bedrock + SigV4 credentials)
+requests-aws4auth>=1.3.0       # SigV4 request signing for opensearch-py
